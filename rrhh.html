@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Treballa amb nosaltres - Textilària 4.0</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- ===== CAPÇALERA ===== -->
+    <header>
+        <div class="container">
+            <h1>Textilària, S.A.</h1>
+            <p>Pla de Transformació Digital cap a Indústria 4.0</p>
+        </div>
+    </header>
+
+    <!-- ===== MENÚ DE NAVEGACIÓ ===== -->
+    <nav>
+        <div class="container">
+            <ul>
+                <li><a href="index.html">Empresa Clàssica</a></li>
+                <li><a href="diagnosi.html">Diagnosi i Digitalització</a></li>
+                <li><a href="transformacio.html">Sistema 4.0 i Pla</a></li>
+                <li><a href="rrhh.html">Treballa amb nosaltres</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- ===== CONTINGUT PRINCIPAL ===== -->
+    <main class="container">
+        <h1>Uneix-te a la transformació digital</h1>
+
+        <section>
+            <h2>Perfils que busquem</h2>
+            <p>En el marc del nostre pla de transformació cap a Indústria 4.0, estem ampliant l'equip amb persones talentoses que vulguin formar part del canvi. Busquem professionals amb ganes d'aprendre i contribuir en un entorn digital innovador.</p>
+            <ul>
+                <li><strong>Tècnic/a IoT</strong> - Instal·lació i manteniment de sensors i xarxes industrials</li>
+                <li><strong>Analista de dades</strong> - Interpretació de dades per millora contínua</li>
+                <li><strong>Especialista en ciberseguretat industrial</strong></li>
+                <li><strong>Coordinador/a de transformació digital</strong></li>
+                <li><strong>Tècnic de manteniment predictiu</strong></li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Formulari de candidatura</h2>
+            <p>Si vols formar part del nostre equip, omple el formulari següent. Les dades recollides s'utilitzaran exclusivament per a la gestió d'aquest procés de selecció.</p>
+
+            <!-- ===== FORMULARI DE CANDIDATURA ===== -->
+            <form id="formCandidatura" method="post" action="#">
+                <!-- Nom complet -->
+                <div class="form-group">
+                    <label for="nom">Nom complet *</label>
+                    <input type="text" id="nom" name="nom" placeholder="Escriu el teu nom i cognoms" required>
+                </div>
+
+                <!-- Email -->
+                <div class="form-group">
+                    <label for="email">Correu electrònic *</label>
+                    <input type="email" id="email" name="email" placeholder="exemple@domini.com" required>
+                </div>
+
+                <!-- Telèfon -->
+                <div class="form-group">
+                    <label for="telefon">Telèfon de contacte *</label>
+                    <input type="tel" id="telefon" name="telefon" placeholder="600 000 000" required>
+                </div>
+
+                <!-- Població -->
+                <div class="form-group">
+                    <label for="poblacio">Població / Disponibilitat geogràfica</label>
+                    <input type="text" id="poblacio" name="poblacio" placeholder="Ciutat on resides">
+                </div>
+
+                <!-- Oferta (select) -->
+                <div class="form-group">
+                    <label for="oferta">Oferta a la qual optes *</label>
+                    <select id="oferta" name="oferta" required>
+                        <option value="">-- Selecciona una opció --</option>
+                        <option value="iot">Tècnic/a IoT</option>
+                        <option value="dades">Analista de dades</option>
+                        <option value="ciberseguretat">Especialista en ciberseguretat industrial</option>
+                        <option value="coordinador">Coordinador/a transformació digital</option>
+                        <option value="predictiu">Tècnic de manteniment predictiu</option>
+                    </select>
+                </div>
+
+                <!-- Experiència (radio) -->
+                <div class="form-group">
+                    <label>Nivell d'experiència *</label>
+                    <div class="radio-group">
+                        <input type="radio" id="sense" name="experiencia" value="sense" required>
+                        <label for="sense">Sense experiència (cursant formació)</label>
+                    </div>
+                    <div class="radio-group">
+                        <input type="radio" id="inici" name="experiencia" value="inici">
+                        <label for="inici">Menys de 2 anys</label>
+                    </div>
+                    <div class="radio-group">
+                        <input type="radio" id="mitja" name="experiencia" value="mitja">
+                        <label for="mitja">2 a 5 anys</label>
+                    </div>
+                    <div class="radio-group">
+                        <input type="radio" id="alta" name="experiencia" value="alta">
+                        <label for="alta">Més de 5 anys</label>
+                    </div>
+                </div>
+
+                <!-- Tecnologies (checkbox) -->
+                <div class="form-group">
+                    <label>Coneixements en tecnologies (pots marcar més d'una)</label>
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="iot" name="tecnologies" value="iot">
+                        <label for="iot">IoT / Sensors</label>
+                    </div>
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="dades" name="tecnologies" value="dades">
+                        <label for="dades">Anàlisi de dades / Big Data</label>
+                    </div>
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="erp" name="tecnologies" value="erp">
+                        <label for="erp">ERP / MES</label>
+                    </div>
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="ia" name="tecnologies" value="ia">
+                        <label for="ia">IA / Machine Learning</label>
+                    </div>
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="ciberseguretat_check" name="tecnologies" value="ciberseguretat">
+                        <label for="ciberseguretat_check">Ciberseguretat</label>
+                    </div>
+                </div>
+
+                <!-- Motivació (textarea) -->
+                <div class="form-group">
+                    <label for="motivacio">Motivació per formar part del projecte *</label>
+                    <textarea id="motivacio" name="motivacio" rows="5" placeholder="Explica per què t'interessa aquesta oportunitat i què pots aportar..." required></textarea>
+                </div>
+
+                <!-- Acceptació política privacitat (checkbox obligatori) -->
+                <div class="form-group">
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="privacitat" name="privacitat" required>
+                        <label for="privacitat">He llegit i accepto la <a href="#">política de privacitat</a> *</label>
+                    </div>
+                </div>
+
+                <!-- Missatge d'error global -->
+                <div id="errorMessage" class="error-message"></div>
+
+                <!-- Botó enviar -->
+                <button type="submit" class="btn-submit">Enviar candidatura</button>
+            </form>
+        </section>
+
+        <section>
+            <h2>Protecció de dades</h2>
+            <p><strong>Dades que recollim:</strong> nom, email, telèfon, població, oferta seleccionada, nivell d'experiència, tecnologies conegudes i motivació.</p>
+            <p><strong>Finalitat:</strong> Gestionar el procés de selecció de personal per a les ofertes vinculades a la transformació digital de l'empresa.</p>
+            <p><strong>Proporcionalitat:</strong> Totes les dades demanades són necessàries per avaluar la idoneïtat del candidat. No demanem dades excessives com DNI, data de naixement, estat civil o ideologia perquè no són rellevants per a una primera candidatura.</p>
+        </section>
+    </main>
+
+    <!-- ===== PEU DE PÀGINA ===== -->
+    <footer>
+        <div class="container">
+            <p>Textilària, S.A. - Pla de Transformació Digital | Curs Aplicacions Web</p>
+        </div>
+    </footer>
+
+    <!-- ===== JAVASCRIPT PER VALIDACIÓ ===== -->
+    <script>
+        document.getElementById("formCandidatura").addEventListener("submit", function(event) {
+            let errors = [];
+            const errorDiv = document.getElementById("errorMessage");
+            errorDiv.innerHTML = "";
+
+            // Validar nom
+            const nom = document.getElementById("nom").value.trim();
+            if (nom === "") {
+                errors.push("El camp Nom és obligatori.");
+            }
+
+            // Validar email (format addicional per si el navegador no ho fa)
+            const email = document.getElementById("email").value.trim();
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if (email === "") {
+                errors.push("El camp Correu electrònic és obligatori.");
+            } else if (!emailRegex.test(email)) {
+                errors.push("El format del correu electrònic no és vàlid (ex: nom@domini.com).");
+            }
+
+            // Validar telèfon
+            const telefon = document.getElementById("telefon").value.trim();
+            if (telefon === "") {
+                errors.push("El camp Telèfon és obligatori.");
+            } else if (!/^[0-9]{9,15}$/.test(telefon.replace(/\s/g, ''))) {
+                errors.push("El telèfon ha de tenir entre 9 i 15 dígits.");
+            }
+
+            // Validar oferta seleccionada
+            const oferta = document.getElementById("oferta").value;
+            if (oferta === "") {
+                errors.push("Has de seleccionar una oferta.");
+            }
+
+            // Validar experiència (radio)
+            const experiencia = document.querySelector('input[name="experiencia"]:checked');
+            if (!experiencia) {
+                errors.push("Has de seleccionar un nivell d'experiència.");
+            }
+
+            // Validar motivació
+            const motivacio = document.getElementById("motivacio").value.trim();
+            if (motivacio === "") {
+                errors.push("El camp Motivació és obligatori.");
+            } else if (motivacio.length < 20) {
+                errors.push("La motivació ha de tenir com a mínim 20 caràcters.");
+            }
+
+            // Validar acceptació privacitat
+            const privacitat = document.getElementById("privacitat").checked;
+            if (!privacitat) {
+                errors.push("Has d'acceptar la política de privacitat per enviar la candidatura.");
+            }
+
+            // Si hi ha errors, mostrar i cancel·lar enviament
+            if (errors.length > 0) {
+                event.preventDefault();
+                errorDiv.innerHTML = errors.join("<br>");
+                errorDiv.style.display = "block";
+                // Desplaçar cap amunt per veure els errors
+                window.scrollTo({ top: 0, behavior: "smooth" });
+            } else {
+                // Si tot és correcte, mostrar missatge de confirmació
+                alert("Candidatura enviada correctament. Gràcies per el teu interès!");
+                // En un cas real, aquí s'enviaria el formulari al servidor
+                // event.preventDefault(); // Descomentar si volem simular sense enviar
+            }
+        });
+    </script>
+</body>
+</html>
+<nav>
+    <div class="container">
+        <ul>
+            <li><a href="index.html">Empresa Clàssica</a></li>
+            <li><a href="diagnosi.html">Diagnosi i Digitalització</a></li>
+            <li><a href="transformacio.html">Sistema 4.0 i Pla</a></li>
+            <li><a href="rrhh.html">Treballa amb nosaltres</a></li>  <!-- NUEVO -->
+        </ul>
+    </div>
+</nav>
